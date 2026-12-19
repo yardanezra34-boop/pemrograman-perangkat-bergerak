@@ -1,0 +1,6 @@
+# Salin berkas ini ke android/key.properties dan isi nilainya secara lokal.
+# JANGAN commit android/key.properties atau file keystore (*.jks / *.keystore) ke Git.
+storePassword=GANTI_DENGAN_STORE_PASSWORD
+keyPassword=GANTI_DENGAN_KEY_PASSWORD
+keyAlias=upload
+storeFile=C:/path/absolut/ke/upload-keystore.jks
